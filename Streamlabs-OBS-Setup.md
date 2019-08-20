@@ -24,5 +24,5 @@ _For whatever reason Streamlabs OBS doesn't have the Interact feature for Browse
 5. Copy the `obs-browser` folder
 6. Return to the AppData/Roaming folder
 7. Find the `slobs-client` folder and inside find the `plugin_config` folder
-8. Paste the `obs-browser` copied from earlier folder
+8. Paste the `obs-browser` folder copied from earlier
 9. Your settings from OBS should now be copied over to Streamlabs OBS
