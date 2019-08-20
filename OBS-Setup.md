@@ -1,4 +1,4 @@
-This guide is for vanilla Open Broadcasting Software which you may find here: https://www.obsproject.com
+This guide is for the vanilla Open Broadcasting Software which you may find here: https://www.obsproject.com
 
 _Note that in order to set up the parser's settings Streamlabs OBS, you must install and follow this guide too._
 
