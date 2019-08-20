@@ -1,7 +1,8 @@
 The ACTWebSocket plugin provides several features over OverlayPlugin including
 * More global hotkey controls
-* Global control over size, opacity
-* Ability to embed on streaming programs
+* Global control over size, opacity, and more
+* Embedding on streaming programs
+* Access the parser on multiple devices (ie. phone)
 * More up to date Browser wrapper
 
 Unfortunately it's a little more complicated to set up.
