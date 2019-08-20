@@ -1,4 +1,3 @@
-## Basic Installation
 The ACTWebSocket plugin provides several features over OverlayPlugin including
 * More global hotkey controls
 * Global control over size, opacity
