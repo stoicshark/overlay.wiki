@@ -5,6 +5,7 @@ The ACTWebSocket plugin provides several features over OverlayPlugin including
 * Ability to embed on streaming programs
 * More up to date Browser wrapper
 
+Unfortunately it's a little more complicated to set up.
 
 ### Required Files
 * [ACTWebSocket](https://github.com/stoicshark/overlay/raw/master/act/ACTWebSocket.zip)
