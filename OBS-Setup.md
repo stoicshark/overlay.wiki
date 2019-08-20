@@ -18,6 +18,6 @@ _A good starting point for width is 500 and 600 for height._
 
 `http://127.0.0.1:10501/github/stoicshark/overlay/settings.html`
 
-2. Delete anything inside the Custom CSS field, set width to 600 and height to 500. Then hit Ok
+2. Delete anything inside the Custom CSS field, set width to 700 and height to 500. Then hit Ok
 3. Either in the Preview Window or under Sources, right click on the the Browser Source and select "Interact" to use the settings page
 4. Save and remove or hide the Browser Source when done
