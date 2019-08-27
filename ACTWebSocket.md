@@ -40,3 +40,5 @@ ACTWebSocket should now be set up. You can close the OverlayProc Manager, it wil
 Resizing the parser can be a little difficult without visual aid.
 
 In the OverlayProc Manager under the "Preperences" (sic) tab, setting the background to White will make it easier to find the bottom right corner of the overlay. Make sure to set it back to Transparent and toggle Show when done to refresh the overlay.
+## Known issues
+Closing the Settings window will not allow you to bring it up again on clicking the overlay's setting button. Either keep the Setting's window open once opened or restart the plugin or ACT completely to fix the issue.
