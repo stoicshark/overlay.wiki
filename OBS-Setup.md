@@ -1,7 +1,5 @@
 This guide is for the vanilla Open Broadcasting Software which you may find here: https://www.obsproject.com
 
-_Note that in order to set up the parser's settings in Streamlabs OBS, you must install and follow this guide too._
-
 ## Basic Setup
 _This guide assumes you've installed OBS and have knowledge of setting up Scenes and Sources. Have ACT and ACTWebSocket running during setup._
 1. In OBS set up a new Browser Source and enter the following URL
