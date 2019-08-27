@@ -22,4 +22,4 @@ _A good starting point for width is 500 and 600 for height._
 ## Interacting with the Overlay
 _The parser overlay set up within OBS is separate from the overlay ACTWebSocket displays for you. To interact with OBS's overlay for viewers to see, do the following:_
 
-1. 3. Under Sources, right click on the overlay's Browser Source and select "Interact" to interact with it.
+1. Under Sources, right click on the overlay's Browser Source and select "Interact" to interact with it.
