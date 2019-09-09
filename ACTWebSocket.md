@@ -8,7 +8,7 @@ The ACTWebSocket plugin provides several features over OverlayPlugin including
 Unfortunately it's a little more complicated to set up.
 
 ### Required Files
-* [ACTWebSocket](https://github.com/stoicshark/overlay/raw/master/act/ACTWebSocket.zip)
+* [ACTWebSocket](https://mega.nz/#!wrQEnIZB!sXIsmJLLIougmy1VRfjUfVcekB71e7HDpd3RhCrduSc)
 
 ## Basic Installation
 1. Unblock ACTWebSocket.zip and extract it anywhere. (in ACT folder recommended)
