@@ -28,7 +28,7 @@ Unfortunately it's a little more complicated to set up.
 ![](https://i.imgur.com/gpcFYCP.png)
 
 4. Turn Server Status: On
-5. Add URL: `http://stoicshark.github.io/overlay`
+5. Add URL: `http://stoicshark.github.io/overlay/`
 6. Start/Stop OverlayProc, OverlayProc Manager should open in another window. If not, use Open Manager.
 7. Select "Parser" from the overlay list and click New
 
